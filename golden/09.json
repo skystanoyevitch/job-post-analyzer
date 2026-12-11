@@ -1,0 +1,37 @@
+{
+  "title": "AI & Data Engineer",
+  "company": "Phykion",
+  "work_mode": "hybrid",
+  "location": "San Diego, CA",
+  "salary": {
+    "min_usd": 160000,
+    "max_usd": 180000
+  },
+  "required_skills": [
+    "B.S. in computer science, data science, computational biology, mathematics, or related discipline (or equivalent education and experience)",
+    "Machine-learning or data engineering",
+    "LLM and agent frameworks",
+    "Integrating AI into real systems and workflows",
+    "Expert SQL",
+    "Expert Python",
+    "Cloud infrastructure",
+    "Workflow orchestration",
+    "Clean, versioned datasets",
+    "scikit-learn",
+    "PyTorch or similar ML toolchain",
+    "Rigorous model evaluation and validation",
+    "Working independently in a small company",
+    "Authorization to work in the United States"
+  ],
+  "nice_to_have_skills": [
+    "Biological data (genomics, genotype-to-phenotype prediction, strain or process optimization)",
+    "Time-series and sensor data from physical systems",
+    "Infrastructure as code",
+    "Containerization",
+    "CI/CD for data and ML workloads",
+    "Early-stage company experience",
+    "Interest in biotechnology, energy, or climate"
+  ],
+  "min_years_experience": 4,
+  "max_years_experience": null
+}

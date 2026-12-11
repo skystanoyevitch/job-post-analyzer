@@ -1,0 +1,40 @@
+{
+  "title": "Agentic AI Engineer (Insurance & Agentic Workflows)",
+  "company": "Mapfre",
+  "work_mode": "hybrid",
+  "location": "Boston or Webster",
+  "salary": {
+    "min_usd": 140000,
+    "max_usd": 191000
+  },
+  "required_skills": [
+    "Python",
+    "software engineering fundamentals",
+    "API and tool integration",
+    "automated testing",
+    "error handling",
+    "version control",
+    "debugging non-deterministic systems",
+    "LLM-based application development",
+    "agentic systems (tool calling, multi-step workflows) deployed to production",
+    "agent framework or SDK (LangGraph preferred)",
+    "major model APIs or managed AI platform (e.g., Amazon Bedrock)",
+    "LLM and agent evaluation (test datasets, metrics, regression testing, model-based evaluators)",
+    "agent reliability and security risks",
+    "stakeholder communication"
+  ],
+  "nice_to_have_skills": [
+    "insurance domain knowledge",
+    "claims or underwriting experience",
+    "AWS cloud deployment",
+    "containers",
+    "CI/CD",
+    "retrieval-augmented generation (RAG)",
+    "context engineering",
+    "structured outputs",
+    "MCP servers",
+    "mentoring team members"
+  ],
+  "min_years_experience": 2,
+  "max_years_experience": null
+}

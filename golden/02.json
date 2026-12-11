@@ -1,0 +1,37 @@
+{
+  "title": "Junior AI Engineer",
+  "company": "TOGA Technology",
+  "work_mode": "unknown",
+  "location": null,
+  "salary": {
+    "min_usd": null,
+    "max_usd": null
+  },
+  "required_skills": [
+    "Python",
+    "data structures",
+    "algorithms",
+    "software design",
+    "APIs",
+    "Git",
+    "debugging",
+    "basic SQL"
+  ],
+  "nice_to_have_skills": [
+    "LLM APIs",
+    "RAG",
+    "tool calling",
+    "LangGraph",
+    "LangChain",
+    "FastAPI",
+    "asynchronous Python",
+    "AWS",
+    "Docker",
+    "PostgreSQL",
+    "Redis",
+    "MCP",
+    "AI-assisted coding tools"
+  ],
+  "min_years_experience": 0,
+  "max_years_experience": 2
+}

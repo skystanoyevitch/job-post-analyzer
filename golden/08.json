@@ -1,0 +1,31 @@
+{
+  "title": "Senior AI Researchers & Engineers",
+  "company": "NVIDIA",
+  "work_mode": "unknown",
+  "location": null,
+  "salary": {
+    "min_usd": 187500,
+    "max_usd": 364000
+  },
+  "required_skills": [
+    "Python",
+    "C/C++ or Rust",
+    "GPU programming",
+    "CUDA or comparable accelerator platforms",
+    "Agent systems, coding agents, model training, reinforcement learning, or modern AI inference systems experience",
+    "Software engineering fundamentals"
+  ],
+  "nice_to_have_skills": [
+    "PhD research in a relevant area",
+    "Building coding agents, autonomous software-engineering systems, developer tools, or agent training and evaluation environments",
+    "GPU performance optimization",
+    "TRT-LLM",
+    "SGLang",
+    "vLLM",
+    "Transformer Engine",
+    "Open-source contributions",
+    "Relevant publications"
+  ],
+  "min_years_experience": 6,
+  "max_years_experience": null
+}

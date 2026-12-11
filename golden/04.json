@@ -1,0 +1,21 @@
+{
+  "title": "AI Engineering Intern",
+  "company": "Artefact",
+  "work_mode": "hybrid",
+  "location": "New York",
+  "salary": {
+    "min_usd": null,
+    "max_usd": null
+  },
+  "required_skills": [
+    "Python",
+    "Git",
+    "software engineering basics",
+    "tests",
+    "fluent English",
+    "LLMs, agents or RAG experience"
+  ],
+  "nice_to_have_skills": [],
+  "min_years_experience": null,
+  "max_years_experience": null
+}

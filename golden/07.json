@@ -1,0 +1,22 @@
+{
+  "title": "ML Infrastructure Lead (Ad Response Prediction)",
+  "company": "Amazon",
+  "work_mode": "unknown",
+  "location": "Palo Alto, CA; Arlington, VA; Seattle, WA",
+  "salary": {
+    "min_usd": 168100,
+    "max_usd": 261500
+  },
+  "required_skills": [
+    "5+ years non-internship professional software development",
+    "Programming in at least one software programming language",
+    "5+ years leading design or architecture of new and existing systems (design patterns, reliability, scaling)",
+    "Experience as a mentor, tech lead, or leading an engineering team"
+  ],
+  "nice_to_have_skills": [
+    "5+ years full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)",
+    "Bachelor's degree in computer science or equivalent"
+  ],
+  "min_years_experience": 5,
+  "max_years_experience": null
+}

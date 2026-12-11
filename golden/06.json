@@ -1,0 +1,49 @@
+{
+  "title": "AI Application Developer",
+  "company": "DuraTech Industries",
+  "work_mode": "unknown",
+  "location": "La Crosse, Wisconsin",
+  "salary": {
+    "min_usd": null,
+    "max_usd": null
+  },
+  "required_skills": [
+    "Associate's degree in computer science, software engineering, information technology, or related field",
+    "Python",
+    "REST APIs",
+    "Relational databases (e.g., PostgreSQL, Microsoft SQL Server)",
+    "Integration using APIs, messaging systems, and other communication methods",
+    "Automated software testing (unit, integration, regression, load, soak, stress)",
+    "Git",
+    "Docker",
+    "Linux (Ubuntu)",
+    "Secrets management (HashiCorp Vault)",
+    "CI/CD practices"
+  ],
+  "nice_to_have_skills": [
+    "Distributed applications and microservice architectures",
+    "Django",
+    "Django REST Framework",
+    "pytest",
+    "Locust",
+    "Integration of LLMs and vision-language models",
+    "PydanticAI",
+    "LiteLLM",
+    "vLLM",
+    "Ollama",
+    "Structured outputs and prompt engineering",
+    "Asynchronous processing and background tasks",
+    "Celery",
+    "Redis",
+    "Apache Kafka",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Bootstrap",
+    "Manufacturing systems",
+    "ERP systems",
+    "Business automation"
+  ],
+  "min_years_experience": 2,
+  "max_years_experience": null
+}

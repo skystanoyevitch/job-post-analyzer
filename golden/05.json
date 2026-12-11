@@ -1,0 +1,22 @@
+{
+  "title": "AI / ML Engineer Expert",
+  "company": "AfterQuery",
+  "work_mode": "remote",
+  "location": null,
+  "salary": {
+    "min_usd": null,
+    "max_usd": null
+  },
+  "required_skills": [
+    "ML engineering",
+    "inference optimization",
+    "systems ML",
+    "GPU execution",
+    "kernel-level performance",
+    "serving stacks",
+    "numerical and performance trade-offs"
+  ],
+  "nice_to_have_skills": [],
+  "min_years_experience": null,
+  "max_years_experience": null
+}
