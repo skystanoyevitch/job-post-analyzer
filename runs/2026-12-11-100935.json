@@ -1,0 +1,17 @@
+{
+  "passed": {
+    "title": 1,
+    "company": 1,
+    "work_mode": 1,
+    "location": 1,
+    "salary": 1,
+    "required_skills": 0,
+    "nice_to_have_skills": 1,
+    "min_years_experience": 1,
+    "max_years_experience": 1
+  },
+  "cases": 1,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 expected ['JavaScript', 'DOM manipulation', 'JavaScript object model', 'React.js', 'component architecture', 'state management', 'core React principles', 'Redux', 'Redux Toolkit', 'Flux', 'RESTful APIs', 'JSON Web Tokens (JWT)', 'SSO/security standards', 'modern front-end build pipelines', 'NPM', 'Webpack', 'Babel', 'Vite', 'Git', 'GitHub', 'Git-based version control', 'branching', 'pull requests', 'code review', 'test-driven development', 'unit testing', 'debugging', 'troubleshooting', 'problem-solving', 'performance bottleneck analysis', 'collaboration with product owners and UX/UI designers'] \u00b7 got ['JavaScript', 'DOM manipulation', 'JavaScript object model', 'React.js', 'component architecture', 'state management', 'Redux', 'Redux Toolkit', 'Flux', 'RESTful APIs', 'JSON Web Tokens (JWT)', 'SSO', 'front-end build pipelines', 'NPM', 'Webpack', 'Babel', 'Vite', 'Git', 'GitHub', 'version control', 'branching', 'pull requests', 'code review', 'test-driven development', 'unit testing', 'debugging', 'troubleshooting', 'problem-solving', 'performance bottleneck analysis', 'translating business requirements into technical solutions', 'cross-functional collaboration']"
+  ]
+}
