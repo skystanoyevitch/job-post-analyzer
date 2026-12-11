@@ -1,0 +1,62 @@
+The AI Application Developer is responsible for designing, developing, and integrating software applications, with a specialization in applied artificial intelligence (AI). Maintains responsibility for software development and maintenance, integrating AI models and services with existing business systems, and collaborating with internal departments and technical leadership. Delivers scalable and reliable solutions with a focus on accuracy, security, maintainability, and performance that play a critical role in enhancing operational efficiency, cost reduction, and process improvements. Works directly with production and office team members to understand requirements, diagnose issues, and implement new and existing AI-enabled applications.
+
+DuraTech Industries is a growing global Printing Manufacturer located in La Crosse, Wisconsin. We have been manufacturing labels, overlays and metal nameplates for a variety of Original Equipment Manufacturers (OEMs) in the automotive, computer, electronics, industrial and medical markets for the past 45 years. As our company expands, we need talented, forward-thinking team members to add to our team.
+
+We work hard at making a positive, challenging and engaging environment.
+
+We respect and value our people and recognize their diversity as a source of creativity. We value loyalty, dedication, hard work and pride in workmanship. We dedicate ourselves to provide a safe and fun work environment; one that promotes open communication, teamwork, learning and community involvement. Our Team Members are our greatest asset; our leadership in the industries we serve has been achieved because our people are the best.
+
+We are adding an AI Application Developer to our growing team!
+Designs, develops, and maintains AI-enabled software applications utilizing first-principles in engineering.
+Writes and debugs application code with an emphasis on structure, organization, maintainability, security, and reusability.
+Develops and maintains automated software tests, validates application functionality, and troubleshoots production issues with an emphasis on performance, reliability, security, and data integrity.
+Integrates large language models (LLMs), vision-language models, and other AI services into new and existing software applications.
+Develops intelligent workflows for document processing, data extraction, classification, validation, and business process automation.
+Integrates applications with existing enterprise systems, databases, and services using APIs, messaging systems, and other communication methods.
+Develops and optimizes prompts, structured outputs, tool integrations, and validation processes to improve the accuracy and reliability of AI applications.
+Designs and implements intuitive user interfaces and human-in-the-loop processes to simplify complex workflows and enable effective user oversight.
+Collaborates with technical leadership to evaluate AI models, tools, and integration approaches while adhering to established architectures and development standards.
+Works directly with end users to identify requirements, resolve issues, and improve existing applications and workflows.
+
+
+Must haves:
+Associate’s degree in computer science, software engineering, information technology, or other related field required.
+Minimum of 2 years of working experience in software development required, preferably with distributed applications and microservice architectures .
+Proficiency in Python programming required, preferably with Django and Django REST Framework.
+Experience developing and integrating applications using REST APIs, relational databases (e.g., PostgreSQL and Microsoft SQL Server), and other communication methods required.
+Experience developing and maintaining automated software tests, including unit, integration, regression, load, soak, and stress testing required, preferably using pytest and Locust.
+Experience integrating artificial intelligence models and services, including large language models (LLMs) and vision-language models, into software applications preferred.
+Familiarity with AI application development frameworks (e.g., PydanticAI), model gateways (e.g., LiteLLM), and inference engines (e.g., vLLM, Ollama), including structured outputs, prompt engineering, and model API integration preferred.
+Experience with asynchronous processing, background task execution, and messaging systems (e.g., Celery, Redis, and Apache Kafka) preferred.
+Experience with Git, Docker, Linux (Ubuntu), secrets management (with HashiCorp Vault) and CI/CD practices required.
+Experience developing web applications using JavaScript, TypeScript, React, Bootstrap, or related frontend technologies preferred.
+Experience with manufacturing systems, enterprise resource planning (ERP), or business automation preferred.
+Knowledge, skills and abilities crucial to success in this role include:
+
+Understanding of general networking and cybersecurity best practices for software applications and distributed systems.
+Working knowledge of software engineering principles and industry best practices for designing, testing, deploying, and maintaining applications.
+Understanding of AI model integration, inference APIs, and the interaction between application frameworks, model gateways, and inference services.
+Knowledge of secure development practices, including authentication, authorization, data protection, and handling of untrusted inputs.
+Practical understanding of applied AI concepts, including model limitations, output validation, human oversight, and AI-specific security risks.
+Ability to understand unfamiliar codebases, diagnose complex software issues, identify root causes, and develop effective automated tests.
+Strong written and verbal communication skills.
+Ability to apply first principles in engineering.
+Ability to work independently without continued support from others.
+Ability to adapt to task assignments, priorities, and work environment.
+Ability to work and interact well with diverse groups of people.
+Benefits:
+
+401(k)
+401(k) matching
+Dental insurance
+Employee assistance program
+Flexible schedule
+Flexible spending account
+Health insurance
+Health savings account
+Life insurance
+Paid time off
+Referral program
+Retirement plan
+Tuition reimbursement
+Vision insurance

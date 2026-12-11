@@ -1,0 +1,72 @@
+About Phykion
+
+Phykion is reimagining aviation fuel. We cultivate hyper-productive microalgae to produce a scalable, low-carbon oil that drops directly into the HEFA pathway — the most commercially established route to sustainable aviation fuel. Our platform is built on three breakthroughs: a field-proven algae host with 5+ years of outdoor cultivation, proprietary trait stacking that has delivered a 10x gain in oil productivity to date, and an outdoor cultivation process on non-arable land fed by seawater and CO2. We are scaling this validated technology into demonstration production, paving the way for commercial supply of low-carbon oil by the end of the decade. As part of that scale-up, we are building the AI and data capability that will turn a decade of strain-engineering data into faster strain improvement.
+
+The Role
+
+We are seeking an AI & Data Engineer to turn a decade of strain-engineering, omics and cultivation data into models that predict which trait combinations make better algae, to integrate AI into how the company works, and to own the data infrastructure behind it.
+
+This is a hands-on role, building our AI and machine-learning capability and reporting to our CTO. Our data platform collects sensor, assay and process data from our labs and outdoor cultivation systems into a cloud data warehouse, alongside high-throughput biological datasets from years of strain engineering. The successful candidate will interact closely with Phykion’s Trait Discovery and Strain Assessment teams to assemble our biological and cultivation data into model-ready form, build and validate predictive models, make AI a working tool for scientists and operators, and develop the cloud infrastructure it all depends on.
+
+Duties and Responsibilities
+
+Data engineering and cloud infrastructure
+
+Build and administer the cloud data environment: data warehouse, storage, Identity and Access Management (IAM), disaster recovery strategy, and performance and cost optimization
+Create data pipelines including data ingestion, extract-transform-load (ETL), feature engineering, and data-quality checks
+Run and improve day-to-day platform operations using best practices, managed orchestration, infrastructure as code, and version-control systems
+Document created systems and processes
+Data foundation for AI integration and tool development
+
+Unify biological, physiological, and growth-performance data into versioned, model-ready structured data
+Collaborate with scientists to develop, validate, deploy, and refine models that predict strain performance from genotype and phenotype data
+Build near-real-time models on pilot-facility sensor data for cultivation forecasting, anomaly detection and process optimization
+Establish machine learning operations (MLOps) practice: experiment tracking, model versioning, evaluation and monitoring in production
+Evaluate and integrate outside models and partners
+Establish natural-language access to structured data and enable automated experiment close-out reports
+Requirements and Experience
+
+B.S. in computer science, data science, computational biology, mathematics, or related discipline required. Equivalent education and experience considered
+4+ years hands-on experience in machine-learning or data engineering, with direct experience applying large language model (LLM) and agent frameworks to solve data problems
+Demonstrated ability to integrate AI into real systems and workflows as shown by at least one machine-learning or AI capability built, shipped to users and kept running, with evidence it changed how people worked
+Strong data-engineering skills: expert SQL and python, direct experience with cloud infrastructure, workflow orchestration, and the habit of building clean, versioned datasets before modeling
+Fluency in the ML toolchain (scikit-learn, PyTorch or similar; rigorous evaluation and validation)
+Comfortable working independently in a small company
+Authorization to work in the United States is required
+Preferred Experience
+
+Experience working with biological data: genomics, genotype-to-phenotype prediction, strain or process optimization
+Time-series and sensor data from physical systems
+Infrastructure as code, containerization and CI/CD for data and ML workloads
+Early-stage company experience, and an interest in biotechnology, energy or climate
+Work Location and Schedule
+Location — on-site / hybrid at Phykion's San Diego headquarters. Standard schedule, with occasional travel to our Calipatria, CA pilot facility.
+
+Compensation
+
+Pay:: $160,000–180,000 per year.
+
+Benefits:
+
+401(k)
+Dental insurance
+Flexible spending account
+Health insurance
+Paid time off
+Relocation assistance
+Vision insurance
+Equal Opportunity
+
+Phykion is an equal opportunity employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other characteristic protected by law.
+
+Pay: $160,000.00 - $180,000.00 per year
+
+Benefits:
+
+401(k)
+Dental insurance
+Flexible spending account
+Health insurance
+Paid time off
+Vision insurance
+Work Location: Hybrid remote in San Diego, CA 92121
