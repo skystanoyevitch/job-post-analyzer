@@ -1,0 +1,20 @@
+[project]
+name = "job-post-analyzer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "SkyStanoyevitch", email = "skystanoyevitch@proton.me" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic>=2.20.0",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+job-post-analyzer = "job_post_analyzer:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
