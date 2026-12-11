@@ -1,0 +1,136 @@
+Job description
+At Allstate, great things happen when our people work together to protect families and their belongings from life’s uncertainties. And for more than 90 years, our innovative drive has kept us a step ahead of our customers’ evolving needs. From advocating for seat belts, air bags and graduated driving laws, to being an industry leader in pricing sophistication, telematics, and, more recently, device and identity protection. 
+
+Job Description
+
+The Product Engineer architects and designs their digital products using modern tools, technologies, frameworks, and systems. They apply a systematic application of scientific and technological knowledge, methods, and experience to the design, implementation, testing, and documentation of software. They own and manage running their application in production, and ultimately becomes accountable for the success of their digital products through achieving KPIs. Product Engineers at Allstate are considered Software Engineers
+KEY RESPONSIBILITIES
+
+Participate in inceptions and iteration planning meetings, infusing backlogs with technical input working in close partnership with the product manager.
+Leads and participates in daily site, cross-site, and product team standups.
+Leads and participates in retrospectives, demonstrating and encouraging each participant to provide feedback with empathy.
+Participate in high-level and low-level component and system designs
+Participate in performance improvements and tech review meetings
+Partners in collaboration and strategy alignment across product portfolios (cross-product) in partnership with product managers, other peers and key stakeholders.
+Serves as an expert on one or more business domain and a distinguished advocate of multiple technology stacks and shares that knowledge across organizations.
+Coaches the team and leads daily practices of using paired programming and test-driven development in writing software and building products.
+Establishes continuous integration, continuous delivery, and continuous deployment pipelines and practices.
+Provides support for software products in user environments.
+
+
+TECHNICAL SKILLS
+
+Strong proficiency in JavaScript, including DOM manipulation and the JavaScript object model.
+Strong understanding of React.js, component architecture, state management, and core React principles.
+Experience with state-management frameworks such as Redux, Redux Toolkit, or Flux.
+Experience integrating front-end applications with RESTful APIs.
+Knowledge of modern authentication and authorization mechanisms, including JSON Web Tokens (JWT) and SSO/security standards.
+Familiarity with modern front-end build pipelines and development practices.
+Hands-on experience with tools such as NPM, Webpack, Babel, Vite, Git, and GitHub.
+Ability to understand business requirements and translate them into effective technical solutions.
+Strong understanding of Git-based version control, branching, pull requests, and code-review practices.
+Experience with the test driven approach and writing unit tests for front to back coverage
+Strong debugging, troubleshooting, and problem-solving skills.
+Ability to collaborate effectively with product owners, UX/UI designers, API/backend engineers, and other engineering teams.
+Experience with problem-solving and analyzing performance bottlenecks.
+
+Experience
+
+3 or more years of experience (Preferred)
+
+#LI-JK1
+
+Skills
+
+Agile Methodology, Continuous Delivery, Git, JavaScript, React (Software), Software Development, Software Development Life Cycle (SDLC), Unit Testing, User Interfaces (UI)
+Compensation
+
+Compensation offered for this role is 85,000.00 - 145,075.00 annually and is based on experience and qualifications.
+The candidate(s) offered this position will be required to submit to a background investigation.
+
+Joining our team isn’t just a job — it’s an opportunity. One that takes your skills and pushes them to the next level. One that encourages you to challenge the status quo. One where you can shape the future of protection while supporting causes that mean the most to you. Joining our team means being part of something bigger – a winning team making a meaningful impact.
+
+Allstate generally does not sponsor individuals for employment-based visas for this position.
+
+Effective July 1, 2014, under Indiana House Enrolled Act (HEA) 1242, it is against public policy of the State of Indiana and a discriminatory practice for an employer to discriminate against a prospective employee on the basis of status as a veteran by refusing to employ an applicant on the basis that they are a veteran of the armed forces of the United States, a member of the Indiana National Guard or a member of a reserve component.
+
+For jobs in San Francisco, please click “here” for information regarding the San Francisco Fair Chance Ordinance.
+
+
+For jobs in Los Angeles, please click “here” for information regarding the Los Angeles Fair Chance Initiative for Hiring Ordinance.
+
+To view the “EEO Know Your Rights” poster click “here”. This poster provides information concerning the laws and procedures for filing complaints of violations of the laws with the Office of Federal Contract Compliance Programs.
+
+To view the FMLA poster, click “here”. This poster summarizing the major provisions of the Family and Medical Leave Act (FMLA) and telling employees how to file a complaint.
+
+It is the Company’s policy to employ the best qualified individuals available for all jobs. Therefore, any discriminatory action taken on account of an employee’s ancestry, age, color, disability, genetic information, gender, gender identity, gender expression, sexual and reproductive health decision, marital status, medical condition, military or veteran status, national origin, race (include traits historically associated with race, including, but not limited to, hair texture and protective hairstyles), religion (including religious dress), sex, or sexual orientation that adversely affects an employee's terms or conditions of employment is prohibited. This policy applies to all aspects of the employment relationship, including, but not limited to, hiring, training, salary administration, promotion, job assignment, benefits, discipline, and separation of employment.
+
+Allstate provides a comprehensive technology setup, including a laptop, monitors, headset, keyboard, and mouse. Employees eligible to work from home also receive a monthly connectivity reimbursement to help offset internet costs.
+
+When working from home, you must have a dedicated, private workspace free from distractions, along with appropriate desk and seating. Reliable internet is required, with minimum speeds of 50 MB download and 5 MB upload.
+
+To help create a more personal and engaging experience, we ask that you join with your camera on if your interview is virtual. Please also have a Valid Photo Identification available at the start of your interview.  If you require any accommodations or have questions ahead of your interview please reach out to your recruiter.
+
+Note: Internal candidates are only asked to join on video; a Valid Photo Identification is not needed for the interview.
+
+Keys to Success
+At Allstate, it’s all about teamwork, flexibility, and thinking ahead. We all contribute to the bigger picture, combining unique ideas to design innovative, more affordable protection solutions for customers.
+
+We look for candidates with these skills to help us achieve that goal:
+
+Learning agility
+
+Quickly adapt to new situations, continually build new skills, experiment, and embrace new ways of doing things
+
+Customer centricity
+
+Deliver exceptional experience with a customer-first mindset and human-centered design
+
+Digital literacy
+
+Discover and apply emerging digital technology tools, data and insights.
+
+Results-oriented
+
+Start with measurable outcomes and drive results with speed
+
+Inclusive leadership
+
+Integrate diverse viewpoints into decision-making processes to enhance creativity and innovation
+
+Together, we’re all working toward Our Shared Purpose, using our strengths to make a real difference for our people, our customers, our company, and the world around us.
+
+Working together
+You’re in Good Hands® is more than a promise we make to our customers. It’s a promise we make to our employees, too.
+
+We want you to love where you work. That starts with the freedom to be yourself. Our workplace flexibility and focus on individuality means everyone is seen, heard and respected.
+
+When you join us, you’ll have the opportunity to push your skills to the next level with access to development programs to support your career aspirations – whatever that means for you. Because as you learn and grow, so do we.
+
+Working here also means getting the chance to make a real impact in your community. We have been driving change for over 90 years, but the mark we leave on the world can be even greater when we work together.
+
+Benefits
+Experience the benefits that make Allstate a great place to work.
+
+*Benefits vary based on position.
+
+Health
+Medical, dental and vision coverage
+HSAs and FSAs
+Wellbeing programs
+Free therapy sessions
+Retirement
+401(k) plan
+Pension plan
+Free financial counseling
+Work-life balance
+Paid time off
+Work flexibility
+Career development
+Talent shares
+Tuition reimbursement
+Learning opportunities
+For a full description of Allstate’s benefits visit our benefits page
+
+A workplace for everyone
+We are all stronger when everyone feels safe, respected, and heard. By bringing together diverse perspectives, values and ideas, we can give our employees, customers and communities a better experience.

@@ -1,0 +1,48 @@
+Full job description
+About the Role
+
+At TOGA Technology, we build AI assistants and agent workflows that connect enterprise knowledge, data, and business tools. Our challenge is to turn fast-moving advances in AI into products that people can rely on at work.
+
+We are looking for a Junior AI Engineer who enjoys building software, asking good questions, and testing new ideas. You will work directly with our AI engineering lead, contribute to production systems, and learn how to make AI agents more useful, reliable, and efficient.
+
+You do not need to know every AI framework. We care about your engineering foundation, what you have built, and how you approach unfamiliar problems.
+
+What You'll Work On
+
+Build Python backend features and AI agents that use LLMs and external tools.
+Connect AI workflows to enterprise APIs, knowledge bases, and business systems.
+Prototype new ideas, test them, and help turn promising results into product features.
+Write software tests and AI evaluations; use logs and feedback to understand failures.
+Help improve system quality, response time, cost, security, and reliability.
+Collaborate on design discussions, code reviews, and clear technical documentation.
+What We're Looking For
+
+We welcome recent graduates, self-taught developers, and early-career engineers with approximately 0–2 years of relevant experience. Projects, internships, research, and open-source work all count.
+
+Strong Python skills and a solid understanding of data structures, algorithms, and software design.
+Familiarity with APIs, Git, debugging, and basic SQL.
+Experience building software projects, with the ability to explain your choices and what you learned.
+Interest in LLMs, AI agents, and the limits of current AI technology.
+Clear communication, curiosity, initiative, and openness to feedback.
+A degree in Computer Science or a related field is welcome, but not required if you can demonstrate equivalent skills.
+
+Helpful, Not Required
+
+Experience with LLM APIs, RAG, tool calling, LangGraph or LangChain, FastAPI, asynchronous Python, AWS, Docker, PostgreSQL, Redis, MCP, or AI-assisted coding tools is a plus. You can learn our specific tools and systems on the job.
+
+What Growth Looks Like
+
+From early on, you will have opportunities to make real contributions with guidance from the team.
+
+Examples include:
+
+Shipping a focused agent feature or integration, with tests and code review.
+Investigating an agent failure, testing a proposed fix, and measuring the result.
+Taking increasing ownership of a component as you show readiness.
+You will learn how we design, evaluate, release, and operate enterprise AI systems. Over time, you can contribute to larger technical decisions and help shape the products we build.
+
+How We Work
+
+We value thoughtful experiments, practical solutions, and engineering quality. We use modern development tools, including AI coding assistants, but we remain responsible for understanding, testing, and reviewing the software we ship. We share knowledge, welcome different ideas, and learn from mistakes.
+
+If you enjoy building software and want to grow while solving real AI engineering problems, we'd love to hear about something you've built.
