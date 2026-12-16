@@ -1,0 +1,45 @@
+{
+  "passed": {
+    "title": 8,
+    "company": 9,
+    "work_mode": 9,
+    "location": 9,
+    "salary": 9,
+    "min_years_experience": 9,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.7360714285714286,
+      "recall": 0.6332757296466973
+    },
+    "nice_to_have_skills": {
+      "precision": 0.849047619047619,
+      "recall": 0.737936507936508
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['branching', 'code review', 'core react principles', 'pull requests', 'sso/security standards'] \u00b7 extra ['continuous delivery', 'continuous deployment', 'continuous integration', 'sso']",
+    "02 \u00b7 required_skills \u00b7 missing ['basic sql'] \u00b7 extra ['sql']",
+    "04 \u00b7 required_skills \u00b7 missing ['llms, agents or rag experience'] \u00b7 extra ['experience building with llms, agents or rag', 'studying computer science, engineering, data science or a related field']",
+    "05 \u00b7 required_skills \u00b7 missing ['numerical and performance trade-offs'] \u00b7 extra ['numerical and performance trade-off reasoning']",
+    "06 \u00b7 title \u00b7 expected 'AI Application Developer' \u00b7 got None",
+    "06 \u00b7 company \u00b7 expected 'DuraTech Industries' \u00b7 got None",
+    "06 \u00b7 work_mode \u00b7 expected 'unknown' \u00b7 got None",
+    "06 \u00b7 location \u00b7 expected 'La Crosse, Wisconsin' \u00b7 got None",
+    "06 \u00b7 salary \u00b7 expected {'min_usd': None, 'max_usd': None} \u00b7 got None",
+    "06 \u00b7 required_skills \u00b7 missing [\"associate's degree in computer science, software engineering, information technology, or related field\", 'automated software testing (unit, integration, regression, load, soak, stress)', 'ci/cd practices', 'docker', 'git', 'integration using apis, messaging systems, and other communication methods', 'linux (ubuntu)', 'python', 'relational databases (e.g., postgresql, microsoft sql server)', 'rest apis', 'secrets management (hashicorp vault)'] \u00b7 extra []",
+    "06 \u00b7 nice_to_have_skills \u00b7 missing ['apache kafka', 'asynchronous processing and background tasks', 'bootstrap', 'business automation', 'celery', 'distributed applications and microservice architectures', 'django', 'django rest framework', 'erp systems', 'integration of llms and vision-language models', 'javascript', 'litellm', 'locust', 'manufacturing systems', 'ollama', 'pydanticai', 'pytest', 'react', 'redis', 'structured outputs and prompt engineering', 'typescript', 'vllm'] \u00b7 extra []",
+    "06 \u00b7 min_years_experience \u00b7 expected 2 \u00b7 got None",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'Not stated'",
+    "07 \u00b7 required_skills \u00b7 missing ['5+ years leading design or architecture of new and existing systems (design patterns, reliability, scaling)', '5+ years non-internship professional software development'] \u00b7 extra ['5+ years of leading design or architecture of new and existing systems (design patterns, reliability, scaling)', '5+ years of non-internship professional software development']",
+    "07 \u00b7 nice_to_have_skills \u00b7 missing ['5+ years full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)'] \u00b7 extra ['5+ years of full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)']",
+    "08 \u00b7 required_skills \u00b7 missing ['agent systems, coding agents, model training, reinforcement learning, or modern ai inference systems experience', 'c/c++ or rust', 'cuda or comparable accelerator platforms', 'gpu programming', 'python', 'software engineering fundamentals'] \u00b7 extra ['ability to work effectively across system boundaries', 'experience with gpu programming and performance optimization using cuda or comparable accelerator platforms', 'hands-on research or development experience in agent systems, coding agents, model training, reinforcement learning, or modern ai inference systems', \"master's or phd in computer science, electrical engineering, or a related field, or equivalent experience\", 'proficiency in c/c++ or rust', 'solid software engineering fundamentals', 'strong python programming skills']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing ['building coding agents, autonomous software-engineering systems, developer tools, or agent training and evaluation environments', 'gpu performance optimization', 'open-source contributions', 'sglang', 'transformer engine', 'trt-llm', 'vllm'] \u00b7 extra ['experience optimizing and deploying on trt-llm, sglang, vllm, or transformer engine', 'hands-on gpu performance optimization experience', 'impactful research prototypes, deployed systems, benchmark results, or open-source contributions', 'track record of building high-impact coding agents, autonomous software-engineering systems, developer tools, or agent training and evaluation environments']",
+    "09 \u00b7 required_skills \u00b7 missing ['clean, versioned datasets', 'integrating ai into real systems and workflows', 'machine-learning or data engineering', 'working independently in a small company'] \u00b7 extra ['building clean, versioned datasets', 'machine-learning or data engineering experience']",
+    "09 \u00b7 nice_to_have_skills \u00b7 missing ['interest in biotechnology, energy, or climate'] \u00b7 extra ['interest in biotechnology, energy or climate']",
+    "10 \u00b7 required_skills \u00b7 missing ['agent reliability and security risks', 'agentic systems (tool calling, multi-step workflows) deployed to production', 'major model apis or managed ai platform (e.g., amazon bedrock)', 'stakeholder communication'] \u00b7 extra ['agent reliability and security risk assessment', 'agentic systems (tool calling, multi-step workflows)', 'major model apis or managed ai platforms (e.g., amazon bedrock)', 'strong communication skills']",
+    "10 \u00b7 nice_to_have_skills \u00b7 missing ['aws cloud deployment', 'mcp servers'] \u00b7 extra ['aws', 'mcp (model context protocol)']"
+  ]
+}
