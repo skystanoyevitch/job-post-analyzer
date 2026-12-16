@@ -1,11 +1,23 @@
 # eval.py: score extract_job.py against your hand-labelled answers
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 
 from extract_job import JobPost, extract
 
 FIELDS = list(JobPost.model_fields)  # every top-level field in your schema
+
+# Different spellings that mean the same skill. Add to this as you find them.
+ALIASES = {
+    "postgres": "postgresql",
+    "k8s": "kubernetes",
+    "amazon web services": "aws",
+    "js": "javascript",
+    "ts": "typescript",
+    "sql": "basic sql",
+    "sso": "sso/security standards",
+}
 
 
 def normalise(value):
@@ -19,9 +31,32 @@ def normalise(value):
     return value
 
 
+def normalise_skill(skill):
+    skill = skill.strip().lower()                      # "  Python 3.11" -> "python 3.11"
+    skill = re.sub(r"\s+\d+(\.\d+)*\+?$", "", skill)   # drop a trailing version -> "python"
+    return ALIASES.get(skill, skill)                   # "k8s" -> "kubernetes"
+
+
+def score_list(expected, got):
+    want = {normalise_skill(s) for s in expected}  # what the posting really asks for
+    have = {normalise_skill(s) for s in got}       # what the model returned
+    hits = want & have                             # in both
+    precision = len(hits) / len(have) if have else 1.0  # returned nothing = claimed nothing wrong
+    recall = len(hits) / len(want) if want else 1.0     # nothing to find = missed nothing
+    return precision, recall, want - have, have - want
+
+
+def change_label(now, before):
+    if before is None:
+        return "new"
+    diff = round(now - before, 2)
+    return f"{diff:+g}" if diff else ""
+
+
 def main():
     cases = sorted(Path("golden").glob("*.json"))
-    passed = {field: 0 for field in FIELDS}
+    passed = {}       # exact-match field -> how many cases matched
+    list_scores = {}  # list field -> [(precision, recall), ...] one pair per case
     failures = []
 
     for gold_file in cases:
@@ -31,28 +66,42 @@ def main():
         got = job.model_dump() if job else {}  # a failed call fails every field
 
         for field in FIELDS:
-            if normalise(got.get(field)) == normalise(expected[field]):
-                passed[field] += 1
+            if isinstance(expected[field], list):
+                precision, recall, missing, extra = score_list(expected[field], got.get(field) or [])
+                list_scores.setdefault(field, []).append((precision, recall))
+                if missing or extra:
+                    failures.append(f"{case} · {field} · missing {sorted(missing)} · extra {sorted(extra)}")
             else:
-                failures.append(f"{case} · {field} · expected {expected[field]!r} · got {got.get(field)!r}")
+                matched = normalise(got.get(field)) == normalise(expected[field])
+                passed[field] = passed.get(field, 0) + (1 if matched else 0)
+                if not matched:
+                    failures.append(f"{case} · {field} · expected {expected[field]!r} · got {got.get(field)!r}")
 
     # Compare with the last saved run, so you can see what a change did.
     runs = sorted(Path("runs").glob("*.json"))
-    before = json.loads(runs[-1].read_text())["passed"] if runs else {}
-
+    before = json.loads(runs[-1].read_text()) if runs else {}
     n = len(cases)
-    print(f"{'field':<22}{'pass':>6}  change")
-    for field in FIELDS:
-        change = passed[field] - before[field] if field in before else None
-        mark = "new" if change is None else f"{change:+d}" if change else ""
-        print(f"{field:<22}{passed[field]:>4}/{n}  {mark}")
-    total, possible = sum(passed.values()), n * len(FIELDS)
-    print(f"{'overall':<22}{total:>4}/{possible}  ({total / possible:.0%})")
+
+    print("Exact-match fields")
+    for field, count in passed.items():
+        print(f"  {field:<22}{count:>3}/{n}  {change_label(count, before.get('passed', {}).get(field))}")
+
+    print("\nList fields (average across cases)")
+    averages = {}
+    for field, pairs in list_scores.items():
+        precision = sum(p for p, _ in pairs) / len(pairs)
+        recall = sum(r for _, r in pairs) / len(pairs)
+        averages[field] = {"precision": precision, "recall": recall}
+        old = before.get("lists", {}).get(field, {})
+        print(f"  {field:<22}precision {precision:.2f} {change_label(precision, old.get('precision')):>5}"
+              f"   recall {recall:.2f} {change_label(recall, old.get('recall')):>5}")
+
     print("\nFailures:\n" + ("\n".join(failures) or "none"))
 
     Path("runs").mkdir(exist_ok=True)
     stamp = datetime.now().strftime("%Y-%m-%d-%H%M%S")
-    Path(f"runs/{stamp}.json").write_text(json.dumps({"passed": passed, "cases": n, "failures": failures}, indent=2))
+    Path(f"runs/{stamp}.json").write_text(json.dumps(
+        {"passed": passed, "lists": averages, "cases": n, "failures": failures}, indent=2))
 
 
 if __name__ == "__main__":
