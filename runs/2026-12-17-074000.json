@@ -1,0 +1,40 @@
+{
+  "passed": {
+    "title": 8,
+    "company": 9,
+    "work_mode": 9,
+    "location": 9,
+    "salary": 9,
+    "min_years_experience": 9,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.8618181818181819,
+      "recall": 0.7911674347158218
+    },
+    "nice_to_have_skills": {
+      "precision": 0.9303030303030303,
+      "recall": 0.8777777777777779
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['collaboration with product owners and ux/ui designers', 'core react principles'] \u00b7 extra ['collaboration with product owners, ux/ui designers, and backend engineers']",
+    "04 \u00b7 required_skills \u00b7 missing ['tests'] \u00b7 extra ['automated testing']",
+    "06 \u00b7 title \u00b7 expected 'AI Application Developer' \u00b7 got None",
+    "06 \u00b7 company \u00b7 expected 'DuraTech Industries' \u00b7 got None",
+    "06 \u00b7 work_mode \u00b7 expected 'unknown' \u00b7 got None",
+    "06 \u00b7 location \u00b7 expected 'La Crosse, Wisconsin' \u00b7 got None",
+    "06 \u00b7 salary \u00b7 expected {'min_usd': None, 'max_usd': None} \u00b7 got None",
+    "06 \u00b7 required_skills \u00b7 missing [\"associate's degree in computer science, software engineering, information technology, or related field\", 'automated software testing (unit, integration, regression, load, soak, stress)', 'ci/cd practices', 'docker', 'git', 'integration using apis, messaging systems, and other communication methods', 'linux (ubuntu)', 'python', 'relational databases (e.g., postgresql, microsoft sql server)', 'rest apis', 'secrets management (hashicorp vault)'] \u00b7 extra []",
+    "06 \u00b7 nice_to_have_skills \u00b7 missing ['apache kafka', 'asynchronous processing and background tasks', 'bootstrap', 'business automation', 'celery', 'distributed applications and microservice architectures', 'django', 'django rest framework', 'erp systems', 'integration of llms and vision-language models', 'javascript', 'litellm', 'locust', 'manufacturing systems', 'ollama', 'pydanticai', 'pytest', 'react', 'redis', 'structured outputs and prompt engineering', 'typescript', 'vllm'] \u00b7 extra []",
+    "06 \u00b7 min_years_experience \u00b7 expected 2 \u00b7 got None",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'Not stated'",
+    "07 \u00b7 required_skills \u00b7 missing ['5+ years leading design or architecture of new and existing systems (design patterns, reliability, scaling)', '5+ years non-internship professional software development'] \u00b7 extra ['design and architecture of large-scale systems', 'ml infrastructure']",
+    "07 \u00b7 nice_to_have_skills \u00b7 missing [] \u00b7 extra ['code reviews, source control, build processes, testing']",
+    "08 \u00b7 required_skills \u00b7 missing [] \u00b7 extra ['ai inference systems', 'coding agents', 'model training', 'performance optimization', 'reinforcement learning', 'rust']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing ['building coding agents, autonomous software-engineering systems, developer tools, or agent training and evaluation environments', 'relevant publications'] \u00b7 extra ['agent training and evaluation environments', 'autonomous software-engineering systems', 'coding agents', 'developer tools']",
+    "09 \u00b7 required_skills \u00b7 missing ['b.s. in computer science, data science, computational biology, mathematics, or related discipline (or equivalent education and experience)', 'clean, versioned datasets', 'expert sql', 'integrating ai into real systems and workflows', 'working independently in a small company'] \u00b7 extra ['basic sql', 'data pipelines (ingestion, etl, feature engineering, data-quality checks)']"
+  ]
+}

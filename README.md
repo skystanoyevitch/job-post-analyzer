@@ -57,3 +57,11 @@ title 8/10
 List fields (average across cases)
 required_skills precision 0.70 -0.03 recall 0.64 +0.01
 nice_to_have_skills precision 0.82 -0.02 recall 0.75 +0.02
+
+## How scoring works
+
+### code first
+
+### judge for leftovers
+
+### agreement numbers

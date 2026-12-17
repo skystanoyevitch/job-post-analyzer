@@ -1,0 +1,52 @@
+[
+  {
+    "required": "Docker",
+    "returned": "Docker containers",
+    "same": true
+  },
+  {
+    "required": "Machine learning",
+    "returned": "ML",
+    "same": true
+  },
+  {
+    "required": "Java",
+    "returned": "JavaScript",
+    "same": false
+  },
+  {
+    "required": "React",
+    "returned": "React Native",
+    "same": false
+  },
+  {
+    "required": "SQL",
+    "returned": "PostgreSQL",
+    "same": false
+  },
+  {
+    "required": "Cloud platform (AWS, GCP or Azure)",
+    "returned": "AWS",
+    "same": true
+  },
+  {
+    "required": "Communication skills",
+    "returned": "Strong written communication",
+    "same": true
+  },
+  {
+    "required": "Python",
+    "returned": "Pandas",
+    "same": true
+  },
+  {
+    "required": "LLMs",
+    "returned": "Large language models",
+    "same": true
+  },
+  {
+    "required": "CI/CD",
+    "returned": "GitHub Actions",
+    "same": true
+  }
+]

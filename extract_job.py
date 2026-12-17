@@ -42,7 +42,7 @@ def extract(posting: str) -> JobPost | None:
     try:
         response = client.messages.parse(
             model="claude-haiku-5-5",
-            max_tokens=1024,
+            max_tokens=4096,
             messages=[{
                 "role": "user",
                 "content": "Extract the job details from this posting. "

@@ -52,7 +52,10 @@ def judge_matches(missing, extra):
     # Don't trust the judge blindly: keep only pairs made of real leftovers,
     # and use each item once.
     kept, used = [], set()
-    for pair in response.parsed_output.pairs:
+    parsed = response.parsed_output
+    if parsed is None:
+        return []
+    for pair in parsed.pairs:
         required, returned = pair.required.strip().lower(), pair.returned.strip().lower()
         if required in missing and returned in extra and required not in used and returned not in used:
             kept.append(Pair(reason=pair.reason, required=required, returned=returned))

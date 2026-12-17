@@ -1,0 +1,33 @@
+{
+  "passed": {
+    "title": 9,
+    "company": 10,
+    "work_mode": 10,
+    "location": 10,
+    "salary": 10,
+    "min_years_experience": 10,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.8241071428571429,
+      "recall": 0.8783235581622678
+    },
+    "nice_to_have_skills": {
+      "precision": 0.9800000000000001,
+      "recall": 0.99
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['branching', 'code review', 'collaboration with product owners and ux/ui designers', 'core react principles', 'debugging', 'flux', 'git-based version control', 'modern front-end build pipelines', 'performance bottleneck analysis', 'problem-solving', 'pull requests', 'redux', 'redux toolkit', 'troubleshooting'] \u00b7 extra ['agile methodology', 'continuous delivery', 'debugging and troubleshooting', 'problem-solving and performance analysis', 'redux or redux toolkit or flux']",
+    "02 \u00b7 required_skills \u00b7 missing [] \u00b7 extra ['interest in ai agents', 'interest in llms', 'software project experience']",
+    "04 \u00b7 required_skills \u00b7 missing [] \u00b7 extra ['studying computer science, engineering, data science or a related field']",
+    "06 \u00b7 required_skills \u00b7 missing ['integration using apis, messaging systems, and other communication methods', 'relational databases (e.g., postgresql, microsoft sql server)'] \u00b7 extra ['applied ai concepts including model limitations, output validation, and ai-specific security risks', 'microsoft sql server', 'postgresql', 'secure development practices', 'software development experience (minimum 2 years)', 'strong written and verbal communication skills', 'understanding of networking and cybersecurity best practices']",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'ML Infrastructure Engineer, Ad Response Prediction'",
+    "07 \u00b7 required_skills \u00b7 missing ['5+ years non-internship professional software development'] \u00b7 extra ['ml infrastructure for large-scale training and real-time inference']",
+    "08 \u00b7 required_skills \u00b7 missing ['cuda or comparable accelerator platforms', 'gpu programming'] \u00b7 extra ['gpu programming with cuda or comparable accelerator platforms', \"master's or phd in computer science, electrical engineering, or related field (or equivalent experience)\", 'performance optimization']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing [] \u00b7 extra ['agent training and evaluation environments']",
+    "10 \u00b7 nice_to_have_skills \u00b7 missing ['aws cloud deployment'] \u00b7 extra ['aws']"
+  ]
+}

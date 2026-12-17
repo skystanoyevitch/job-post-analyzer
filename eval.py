@@ -27,7 +27,7 @@ def normalise(value):
     if isinstance(value, str):
         return value.strip().lower()
     if isinstance(value, list):
-        return sorted(normalise(v) for v in value)
+        return sorted((normalise(v) for v in value), key=repr)
     if isinstance(value, dict):
         return {k: normalise(v) for k, v in value.items()}
     return value
@@ -68,6 +68,8 @@ def main():
     passed = {}       # exact-match field -> how many cases matched
     list_scores = {}  # list field -> [(precision, recall), ...] one pair per case
     failures = []
+    judged = []       # every pair the judge matched, so you can check its work
+
 
     for gold_file in cases:
         case = gold_file.stem  # "03"
@@ -77,7 +79,7 @@ def main():
 
         for field in FIELDS:
             if isinstance(expected[field], list):
-                precision, recall, missing, extra = score_list(expected[field], got.get(field) or [])
+                precision, recall, missing, extra, pairs = score_list(expected[field], got.get(field) or [])
                 list_scores.setdefault(field, []).append((precision, recall))
                 if missing or extra:
                     failures.append(f"{case} · {field} · missing {sorted(missing)} · extra {sorted(extra)}")
@@ -107,7 +109,8 @@ def main():
               f"   recall {recall:.2f} {change_label(recall, old.get('recall')):>5}")
 
     print("\nFailures:\n" + ("\n".join(failures) or "none"))
-
+    print("\nJudge matched (read these: do you agree?):\n" + ("\n".join(judged) or "none"))
+    print("\nFailures:\n" + ("\n".join(failures) or "none"))
     Path("runs").mkdir(exist_ok=True)
     stamp = datetime.now().strftime("%Y-%m-%d-%H%M%S")
     Path(f"runs/{stamp}.json").write_text(json.dumps(
