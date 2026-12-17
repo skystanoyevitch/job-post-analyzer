@@ -108,7 +108,6 @@ def main():
         print(f"  {field:<22}precision {precision:.2f} {change_label(precision, old.get('precision')):>5}"
               f"   recall {recall:.2f} {change_label(recall, old.get('recall')):>5}")
 
-    print("\nFailures:\n" + ("\n".join(failures) or "none"))
     print("\nJudge matched (read these: do you agree?):\n" + ("\n".join(judged) or "none"))
     print("\nFailures:\n" + ("\n".join(failures) or "none"))
     Path("runs").mkdir(exist_ok=True)
