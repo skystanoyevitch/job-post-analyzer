@@ -81,6 +81,8 @@ def main():
             if isinstance(expected[field], list):
                 precision, recall, missing, extra, pairs = score_list(expected[field], got.get(field) or [])
                 list_scores.setdefault(field, []).append((precision, recall))
+                for pair in pairs:
+                    judged.append(f"{case} · {field} · {pair.required!r} = {pair.returned!r} · {pair.reason}")
                 if missing or extra:
                     failures.append(f"{case} · {field} · missing {sorted(missing)} · extra {sorted(extra)}")
             else:

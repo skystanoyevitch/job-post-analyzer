@@ -48,5 +48,30 @@
     "required": "CI/CD",
     "returned": "GitHub Actions",
     "same": true
+  },
+  {
+    "required": "distributed applications and microservice architectures",
+    "returned": "distributed applications",
+    "same": false
+  },
+  {
+    "required": "structured outputs and prompt engineering",
+    "returned": "structured outputs",
+    "same": false
+  },
+  {
+    "required": "5+ years non-internship professional software development",
+    "returned": "software development experience",
+    "same": false
+  },
+  {
+    "required": "agent systems, coding agents, model training, reinforcement learning, or modern ai inference systems experience",
+    "returned": "agent systems",
+    "same": false
+  },
+  {
+    "required": "agentic systems (tool calling, multi-step workflows) deployed to production",
+    "returned": "agentic systems deployed to production",
+    "same": false
   }
 ]

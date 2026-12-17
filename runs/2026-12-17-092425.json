@@ -1,0 +1,34 @@
+{
+  "passed": {
+    "title": 9,
+    "company": 10,
+    "work_mode": 9,
+    "location": 10,
+    "salary": 10,
+    "min_years_experience": 10,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.9071428571428571,
+      "recall": 0.9407554810780617
+    },
+    "nice_to_have_skills": {
+      "precision": 0.921304347826087,
+      "recall": 0.9343434343434343
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['collaboration with product owners and ux/ui designers', 'core react principles', 'modern front-end build pipelines'] \u00b7 extra []",
+    "04 \u00b7 required_skills \u00b7 missing [] \u00b7 extra ['computer science, engineering, data science or related field studies']",
+    "06 \u00b7 work_mode \u00b7 expected 'unknown' \u00b7 got 'onsite'",
+    "06 \u00b7 required_skills \u00b7 missing ['integration using apis, messaging systems, and other communication methods'] \u00b7 extra ['secure development practices', 'software development experience', 'strong written and verbal communication skills', 'understanding of networking and cybersecurity best practices']",
+    "06 \u00b7 nice_to_have_skills \u00b7 missing ['asynchronous processing and background tasks'] \u00b7 extra ['microservice architectures', 'prompt engineering']",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'Not specified'",
+    "07 \u00b7 nice_to_have_skills \u00b7 missing ['5+ years full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)'] \u00b7 extra ['full software development life cycle experience']",
+    "08 \u00b7 required_skills \u00b7 missing ['gpu programming', 'software engineering fundamentals'] \u00b7 extra ['ai inference systems', 'gpu performance optimization', 'model training', 'reinforcement learning']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing ['gpu performance optimization'] \u00b7 extra ['agent training and evaluation environments', 'developer tools']",
+    "09 \u00b7 required_skills \u00b7 missing ['scikit-learn'] \u00b7 extra []"
+  ]
+}

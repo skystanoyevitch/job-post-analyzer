@@ -1,0 +1,37 @@
+{
+  "passed": {
+    "title": 9,
+    "company": 10,
+    "work_mode": 10,
+    "location": 10,
+    "salary": 10,
+    "min_years_experience": 10,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.58,
+      "recall": 0.6115347018572825
+    },
+    "nice_to_have_skills": {
+      "precision": 0.8370386192754614,
+      "recall": 0.8264790764790766
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['core react principles', 'git-based version control', 'modern front-end build pipelines'] \u00b7 extra ['front-end build pipelines', 'version control']",
+    "04 \u00b7 required_skills \u00b7 missing ['llms, agents or rag experience', 'tests'] \u00b7 extra ['automated testing', 'experience building with llms, agents or rag']",
+    "06 \u00b7 required_skills \u00b7 missing ['automated software testing (unit, integration, regression, load, soak, stress)', 'ci/cd practices', 'integration using apis, messaging systems, and other communication methods', 'relational databases (e.g., postgresql, microsoft sql server)', 'secrets management (hashicorp vault)'] \u00b7 extra ['automated software testing (unit, integration, regression, load, soak, stress testing)', 'ci/cd', 'django', 'django rest framework', 'hashicorp vault', 'microsoft sql server', 'postgresql']",
+    "06 \u00b7 nice_to_have_skills \u00b7 missing ['asynchronous processing and background tasks', 'django', 'django rest framework', 'erp systems', 'integration of llms and vision-language models'] \u00b7 extra ['enterprise resource planning (erp)', 'integrating llms and vision-language models into software applications']",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'Ad Response Prediction ML Infrastructure Lead'",
+    "07 \u00b7 required_skills \u00b7 missing ['5+ years leading design or architecture of new and existing systems (design patterns, reliability, scaling)', '5+ years non-internship professional software development', 'experience as a mentor, tech lead, or leading an engineering team', 'programming in at least one software programming language'] \u00b7 extra ['5+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems', '5+ years of non-internship professional software development experience', '5+ years of programming with at least one software programming language', 'experience as a mentor, tech lead or leading an engineering team']",
+    "07 \u00b7 nice_to_have_skills \u00b7 missing ['5+ years full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)'] \u00b7 extra ['5+ years of full software development life cycle experience, including coding standards, code reviews, source control management, build processes, testing, and operations']",
+    "08 \u00b7 required_skills \u00b7 missing ['agent systems, coding agents, model training, reinforcement learning, or modern ai inference systems experience', 'cuda or comparable accelerator platforms', 'gpu programming'] \u00b7 extra ['agent systems', 'ai inference systems', 'ai systems', 'coding agents', 'compilers', 'computer architecture', 'gpu programming with cuda or comparable accelerator platforms', 'high-performance computing', 'machine learning', 'model training', 'performance optimization', 'reinforcement learning']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing ['building coding agents, autonomous software-engineering systems, developer tools, or agent training and evaluation environments', 'relevant publications'] \u00b7 extra ['agent training and evaluation environments', 'building coding agents or autonomous software-engineering systems', 'developer tools', 'publications']",
+    "09 \u00b7 required_skills \u00b7 missing ['clean, versioned datasets', 'integrating ai into real systems and workflows', 'llm and agent frameworks', 'machine-learning or data engineering', 'pytorch or similar ml toolchain', 'scikit-learn', 'working independently in a small company'] \u00b7 extra ['applied large language model (llm) and agent frameworks for data problems', 'comfortable working independently in a small company', 'demonstrated integration of ai into real systems and workflows', 'fluency in ml toolchain (scikit-learn, pytorch or similar)', 'hands-on machine-learning or data engineering experience', 'versioned dataset construction']",
+    "09 \u00b7 nice_to_have_skills \u00b7 missing ['biological data (genomics, genotype-to-phenotype prediction, strain or process optimization)', 'interest in biotechnology, energy, or climate'] \u00b7 extra ['biological data experience (genomics, genotype-to-phenotype prediction, strain or process optimization)', 'interest in biotechnology, energy or climate']",
+    "10 \u00b7 required_skills \u00b7 missing ['agent framework or sdk (langgraph preferred)', 'agent reliability and security risks', 'agentic systems (tool calling, multi-step workflows) deployed to production', 'api and tool integration', 'automated testing', 'debugging non-deterministic systems', 'error handling', 'llm and agent evaluation (test datasets, metrics, regression testing, model-based evaluators)', 'llm-based application development', 'major model apis or managed ai platform (e.g., amazon bedrock)', 'python', 'software engineering fundamentals', 'stakeholder communication', 'version control'] \u00b7 extra ['agent framework or sdk (langgraph strongly preferred)', \"bachelor's degree in computer science, engineering, or a related quantitative field\", 'experience evaluating llm applications or agents (test datasets, metrics, regression testing, model-based evaluators)', 'hands-on experience building llm-based applications, including at least one deployed agentic system', 'major model apis or managed ai platform such as amazon bedrock', 'software engineering fundamentals (api and tool integration, automated testing, error handling, version control, debugging non-deterministic systems)', 'strong communication skills', 'strong python skills', 'understanding of agent reliability and security risks']",
+    "10 \u00b7 nice_to_have_skills \u00b7 missing ['aws cloud deployment', 'ci/cd', 'containers', 'mcp servers', 'mentoring team members'] \u00b7 extra ['experience deploying production ai applications to the cloud, preferably aws, using containers and ci/cd', 'experience mentoring team members and influencing best practices', 'integrating agents into enterprise systems via apis and mcp']"
+  ]
+}

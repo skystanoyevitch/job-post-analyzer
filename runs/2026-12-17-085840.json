@@ -1,0 +1,37 @@
+{
+  "passed": {
+    "title": 9,
+    "company": 10,
+    "work_mode": 9,
+    "location": 10,
+    "salary": 10,
+    "min_years_experience": 10,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.6918326118326118,
+      "recall": 0.733375226923614
+    },
+    "nice_to_have_skills": {
+      "precision": 0.8961309523809524,
+      "recall": 0.8705627705627705
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['collaboration with product owners and ux/ui designers', 'core react principles'] \u00b7 extra ['cross-functional collaboration']",
+    "04 \u00b7 required_skills \u00b7 missing [] \u00b7 extra [\"enrolled in a bachelor's or master's programme in computer science, engineering, data science or a related field\"]",
+    "06 \u00b7 work_mode \u00b7 expected 'unknown' \u00b7 got 'onsite'",
+    "06 \u00b7 required_skills \u00b7 missing ['automated software testing (unit, integration, regression, load, soak, stress)', 'integration using apis, messaging systems, and other communication methods', 'relational databases (e.g., postgresql, microsoft sql server)', 'secrets management (hashicorp vault)'] \u00b7 extra ['django', 'django rest framework', 'hashicorp vault', 'locust', 'microsoft sql server', 'networking and cybersecurity best practices', 'postgresql', 'pytest', 'secure development practices', 'software development experience with distributed applications and microservice architectures', 'unit, integration, regression, load, soak, and stress testing']",
+    "06 \u00b7 nice_to_have_skills \u00b7 missing ['asynchronous processing and background tasks', 'distributed applications and microservice architectures', 'django', 'django rest framework', 'integration of llms and vision-language models', 'locust', 'pytest'] \u00b7 extra ['integrating llms and vision-language models into applications']",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'Not specified'",
+    "07 \u00b7 required_skills \u00b7 missing ['5+ years leading design or architecture of new and existing systems (design patterns, reliability, scaling)', '5+ years non-internship professional software development', 'experience as a mentor, tech lead, or leading an engineering team', 'programming in at least one software programming language'] \u00b7 extra ['design and architecture of new and existing systems', 'mentoring, tech lead, or engineering team leadership', 'software programming language']",
+    "07 \u00b7 nice_to_have_skills \u00b7 missing ['5+ years full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)'] \u00b7 extra ['full software development life cycle experience']",
+    "08 \u00b7 required_skills \u00b7 missing ['agent systems, coding agents, model training, reinforcement learning, or modern ai inference systems experience', 'c/c++ or rust', 'cuda or comparable accelerator platforms', 'software engineering fundamentals'] \u00b7 extra ['agent systems', 'c/c++', 'coding agents', 'cuda', 'gpu performance optimization', 'model training', 'modern ai inference systems', 'reinforcement learning', 'rust']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing ['building coding agents, autonomous software-engineering systems, developer tools, or agent training and evaluation environments', 'gpu performance optimization', 'relevant publications'] \u00b7 extra ['agent training and evaluation environments', 'coding agents or autonomous software-engineering systems', 'publications']",
+    "09 \u00b7 required_skills \u00b7 missing ['authorization to work in the united states', 'b.s. in computer science, data science, computational biology, mathematics, or related discipline (or equivalent education and experience)', 'clean, versioned datasets', 'llm and agent frameworks', 'machine-learning or data engineering', 'pytorch or similar ml toolchain'] \u00b7 extra ['large language model (llm) and agent frameworks', 'machine learning or data engineering', 'pytorch', 'versioned dataset construction']",
+    "09 \u00b7 nice_to_have_skills \u00b7 missing ['interest in biotechnology, energy, or climate'] \u00b7 extra ['interest in biotechnology, energy or climate']",
+    "10 \u00b7 required_skills \u00b7 missing ['llm and agent evaluation (test datasets, metrics, regression testing, model-based evaluators)', 'major model apis or managed ai platform (e.g., amazon bedrock)'] \u00b7 extra ['evaluation of llm applications and agents', 'major model apis or managed ai platform such as amazon bedrock']"
+  ]
+}

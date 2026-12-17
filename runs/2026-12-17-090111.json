@@ -1,0 +1,38 @@
+{
+  "passed": {
+    "title": 9,
+    "company": 10,
+    "work_mode": 10,
+    "location": 9,
+    "salary": 10,
+    "min_years_experience": 10,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.6324677496416627,
+      "recall": 0.6784597123306801
+    },
+    "nice_to_have_skills": {
+      "precision": 0.8457142857142858,
+      "recall": 0.8569264069264069
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['branching', 'code review', 'collaboration with product owners and ux/ui designers', 'problem-solving', 'pull requests'] \u00b7 extra []",
+    "02 \u00b7 required_skills \u00b7 missing [] \u00b7 extra ['ai agents', 'llms']",
+    "04 \u00b7 required_skills \u00b7 missing ['software engineering basics', 'tests'] \u00b7 extra ['software testing']",
+    "06 \u00b7 required_skills \u00b7 missing [\"associate's degree in computer science, software engineering, information technology, or related field\", 'automated software testing (unit, integration, regression, load, soak, stress)', 'integration using apis, messaging systems, and other communication methods', 'relational databases (e.g., postgresql, microsoft sql server)'] \u00b7 extra ['ability to adapt to task assignments, priorities, and work environment', 'ability to apply first principles in engineering', 'ability to understand unfamiliar codebases and diagnose complex software issues', 'ability to work and interact well with diverse groups of people', 'ability to work independently', \"associate's degree in computer science, software engineering, information technology, or other related field\", 'automated software testing (unit, integration, regression, load, soak, and stress testing)', 'other communication methods for system integration', 'practical understanding of applied ai concepts (model limitations, output validation, human oversight, ai-specific security risks)', 'relational databases (e.g., postgresql and microsoft sql server)', 'secure development practices (authentication, authorization, data protection, handling untrusted inputs)', 'software development experience', 'software engineering principles and industry best practices', 'strong written and verbal communication skills', 'understanding of ai model integration and inference apis', 'understanding of general networking and cybersecurity best practices']",
+    "06 \u00b7 nice_to_have_skills \u00b7 missing ['apache kafka', 'celery', 'distributed applications and microservice architectures', 'erp systems', 'integration of llms and vision-language models', 'litellm', 'ollama', 'pydanticai', 'redis', 'vllm'] \u00b7 extra ['ai application development frameworks (e.g., pydanticai)', 'distributed applications', 'enterprise resource planning (erp)', 'inference engines (e.g., vllm, ollama)', 'integration of ai models and services, including llms and vision-language models', 'messaging systems (e.g., celery, redis, apache kafka)', 'microservice architectures', 'model gateways (e.g., litellm)']",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'ML Infrastructure Technical Lead (Ad Response Prediction)'",
+    "07 \u00b7 required_skills \u00b7 missing ['5+ years leading design or architecture of new and existing systems (design patterns, reliability, scaling)', '5+ years non-internship professional software development', 'experience as a mentor, tech lead, or leading an engineering team', 'programming in at least one software programming language'] \u00b7 extra ['at least one software programming language', 'leading design or architecture of new and existing systems (design patterns, reliability, scaling)', 'mentoring, tech lead, or leading an engineering team', 'professional software development experience']",
+    "07 \u00b7 nice_to_have_skills \u00b7 missing ['5+ years full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)'] \u00b7 extra ['full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)']",
+    "08 \u00b7 required_skills \u00b7 missing ['agent systems, coding agents, model training, reinforcement learning, or modern ai inference systems experience', 'c/c++ or rust', 'cuda or comparable accelerator platforms'] \u00b7 extra ['agent systems', 'ai inference systems', 'c/c++', 'coding agents', 'cuda', 'model training', 'performance optimization', 'reinforcement learning', 'rust']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing ['building coding agents, autonomous software-engineering systems, developer tools, or agent training and evaluation environments', 'phd research in a relevant area', 'relevant publications'] \u00b7 extra ['agent training and evaluation environments', 'autonomous software-engineering systems', 'coding agents', 'developer tools', 'phd research', 'publications']",
+    "09 \u00b7 location \u00b7 expected 'San Diego, CA' \u00b7 got 'San Diego, CA 92121'",
+    "09 \u00b7 required_skills \u00b7 missing ['b.s. in computer science, data science, computational biology, mathematics, or related discipline (or equivalent education and experience)', 'clean, versioned datasets', 'cloud infrastructure', 'integrating ai into real systems and workflows', 'llm and agent frameworks', 'machine-learning or data engineering', 'pytorch or similar ml toolchain', 'scikit-learn', 'working independently in a small company'] \u00b7 extra ['4+ years hands-on experience in machine learning or data engineering', \"bachelor's degree in computer science, data science, computational biology, mathematics, or related discipline (or equivalent education and experience)\", 'building clean, versioned datasets before modeling', 'comfortable working independently in a small company', 'demonstrated integration of ai into real systems and workflows, with at least one ml or ai capability built, shipped to users, and kept running', 'direct experience applying large language model (llm) and agent frameworks to data problems', 'direct experience with cloud infrastructure', 'fluency in the ml toolchain (scikit-learn, pytorch or similar)']",
+    "09 \u00b7 nice_to_have_skills \u00b7 missing ['biological data (genomics, genotype-to-phenotype prediction, strain or process optimization)'] \u00b7 extra ['experience with biological data (genomics, genotype-to-phenotype prediction, strain or process optimization)']",
+    "10 \u00b7 required_skills \u00b7 missing ['agentic systems (tool calling, multi-step workflows) deployed to production', 'llm and agent evaluation (test datasets, metrics, regression testing, model-based evaluators)', 'major model apis or managed ai platform (e.g., amazon bedrock)'] \u00b7 extra ['agentic systems (tool calling, multi-step workflows)', 'evaluation of llm applications or agents', 'major model apis or managed ai platforms (e.g., amazon bedrock)']"
+  ]
+}

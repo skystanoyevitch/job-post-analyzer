@@ -1,0 +1,39 @@
+{
+  "passed": {
+    "title": 9,
+    "company": 10,
+    "work_mode": 9,
+    "location": 10,
+    "salary": 10,
+    "min_years_experience": 10,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.7607142857142857,
+      "recall": 0.7843248149699763
+    },
+    "nice_to_have_skills": {
+      "precision": 0.8688888888888888,
+      "recall": 0.8678499278499279
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['branching', 'code review', 'collaboration with product owners and ux/ui designers', 'core react principles', 'modern front-end build pipelines', 'pull requests'] \u00b7 extra ['continuous delivery', 'continuous deployment', 'continuous integration']",
+    "04 \u00b7 required_skills \u00b7 missing [] \u00b7 extra [\"enrolled in a bachelor's or master's programme in computer science, engineering, data science or related field\"]",
+    "06 \u00b7 work_mode \u00b7 expected 'unknown' \u00b7 got 'onsite'",
+    "06 \u00b7 required_skills \u00b7 missing ['integration using apis, messaging systems, and other communication methods', 'relational databases (e.g., postgresql, microsoft sql server)', 'secrets management (hashicorp vault)'] \u00b7 extra ['hashicorp vault', 'relational databases (postgresql, microsoft sql server)', 'secure development practices (authentication, authorization, data protection, untrusted input handling)', 'software development experience (2+ years)', 'strong written and verbal communication skills', 'understanding of networking and cybersecurity best practices']",
+    "06 \u00b7 nice_to_have_skills \u00b7 missing ['business automation', 'erp systems', 'integration of llms and vision-language models', 'manufacturing systems'] \u00b7 extra ['llm and vision-language model integration', 'manufacturing systems, erp, or business automation experience']",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'ML Infrastructure Engineer (Ad Response Prediction)'",
+    "07 \u00b7 required_skills \u00b7 missing ['5+ years leading design or architecture of new and existing systems (design patterns, reliability, scaling)', '5+ years non-internship professional software development'] \u00b7 extra ['leading design or architecture of new and existing systems (design patterns, reliability, scaling)', 'non-internship professional software development experience']",
+    "07 \u00b7 nice_to_have_skills \u00b7 missing ['5+ years full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)'] \u00b7 extra ['full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)']",
+    "08 \u00b7 required_skills \u00b7 missing ['cuda or comparable accelerator platforms', 'gpu programming'] \u00b7 extra ['ai systems, agentic ai, machine learning, reinforcement learning, compilers, high-performance computing, or computer architecture experience', 'cuda or comparable accelerator platform gpu programming', 'gpu performance optimization']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing ['relevant publications'] \u00b7 extra ['publications']",
+    "09 \u00b7 required_skills \u00b7 missing ['b.s. in computer science, data science, computational biology, mathematics, or related discipline (or equivalent education and experience)', 'clean, versioned datasets', 'expert python', 'expert sql', 'integrating ai into real systems and workflows', 'machine-learning or data engineering', 'pytorch or similar ml toolchain', 'working independently in a small company'] \u00b7 extra ['b.s. in computer science, data science, computational biology, mathematics, or related discipline', 'basic sql', 'machine learning or data engineering', 'ml toolchain', 'python', 'pytorch']",
+    "09 \u00b7 nice_to_have_skills \u00b7 missing ['biological data (genomics, genotype-to-phenotype prediction, strain or process optimization)', 'interest in biotechnology, energy, or climate', 'time-series and sensor data from physical systems'] \u00b7 extra ['biological data (genomics, genotype-to-phenotype prediction)', 'interest in biotechnology, energy or climate', 'strain or process optimization', 'time-series and sensor data']",
+    "10 \u00b7 required_skills \u00b7 missing ['agentic systems (tool calling, multi-step workflows) deployed to production', 'llm and agent evaluation (test datasets, metrics, regression testing, model-based evaluators)', 'major model apis or managed ai platform (e.g., amazon bedrock)', 'stakeholder communication'] \u00b7 extra ['agentic systems deployed to production', 'llm and agent evaluation', 'major model apis or managed ai platforms such as amazon bedrock', 'written and verbal communication']",
+    "10 \u00b7 nice_to_have_skills \u00b7 missing ['aws cloud deployment'] \u00b7 extra ['aws']"
+  ],
+  "judged": []
+}

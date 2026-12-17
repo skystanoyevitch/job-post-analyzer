@@ -1,0 +1,40 @@
+{
+  "passed": {
+    "title": 9,
+    "company": 10,
+    "work_mode": 9,
+    "location": 9,
+    "salary": 10,
+    "min_years_experience": 9,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.6804761904761905,
+      "recall": 0.699301773495322
+    },
+    "nice_to_have_skills": {
+      "precision": 0.8447619047619048,
+      "recall": 0.871024531024531
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['branching', 'code review', 'collaboration with product owners and ux/ui designers', 'core react principles', 'git-based version control', 'modern front-end build pipelines', 'performance bottleneck analysis', 'pull requests'] \u00b7 extra []",
+    "04 \u00b7 required_skills \u00b7 missing ['llms, agents or rag experience'] \u00b7 extra [\"enrolled in a bachelor's or master's programme in computer science, engineering, data science or a related field\", 'experience building with llms, agents or rag']",
+    "06 \u00b7 work_mode \u00b7 expected 'unknown' \u00b7 got 'onsite'",
+    "06 \u00b7 required_skills \u00b7 missing ['integration using apis, messaging systems, and other communication methods', 'relational databases (e.g., postgresql, microsoft sql server)', 'secrets management (hashicorp vault)'] \u00b7 extra ['applied ai concepts (model limitations, output validation, human oversight, ai-specific security risks)', 'hashicorp vault', 'relational databases (postgresql, microsoft sql server)', 'secure development practices', 'software development experience', 'strong written and verbal communication skills', 'understanding of networking and cybersecurity best practices']",
+    "06 \u00b7 nice_to_have_skills \u00b7 missing ['asynchronous processing and background tasks', 'distributed applications and microservice architectures', 'integration of llms and vision-language models', 'structured outputs and prompt engineering'] \u00b7 extra ['asynchronous processing', 'distributed applications', 'integrating llms and vision-language models', 'microservice architectures', 'prompt engineering', 'structured outputs']",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'Not specified'",
+    "07 \u00b7 required_skills \u00b7 missing ['5+ years leading design or architecture of new and existing systems (design patterns, reliability, scaling)', '5+ years non-internship professional software development', 'experience as a mentor, tech lead, or leading an engineering team', 'programming in at least one software programming language'] \u00b7 extra ['leading design or architecture of new and existing systems', 'llm inference infrastructure', 'mentoring, tech lead, or leading an engineering team', 'ml infrastructure for large-scale training and real-time inference', 'software programming (at least one language)']",
+    "07 \u00b7 nice_to_have_skills \u00b7 missing ['5+ years full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)'] \u00b7 extra ['full software development life cycle experience (coding standards, code reviews, source control, build processes, testing, operations)']",
+    "08 \u00b7 required_skills \u00b7 missing ['agent systems, coding agents, model training, reinforcement learning, or modern ai inference systems experience', 'c/c++ or rust', 'cuda or comparable accelerator platforms', 'software engineering fundamentals'] \u00b7 extra ['agent systems', 'ai inference systems', 'c/c++', 'cuda', 'model training', 'performance optimization', 'reinforcement learning', 'rust']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing ['building coding agents, autonomous software-engineering systems, developer tools, or agent training and evaluation environments', 'relevant publications'] \u00b7 extra ['agent training and evaluation environments', 'autonomous software engineering systems', 'coding agents', 'developer tools', 'publications']",
+    "09 \u00b7 location \u00b7 expected 'San Diego, CA' \u00b7 got 'San Diego, CA 92121'",
+    "09 \u00b7 required_skills \u00b7 missing ['clean, versioned datasets', 'integrating ai into real systems and workflows', 'llm and agent frameworks', 'machine-learning or data engineering', 'working independently in a small company'] \u00b7 extra ['ability to work independently in a small company', 'building clean, versioned datasets before modeling', 'demonstrated integration of ai into real systems and workflows (at least one ml or ai capability shipped to users and kept running)', 'experience applying large language model (llm) and agent frameworks to data problems', 'machine-learning or data engineering experience']",
+    "09 \u00b7 nice_to_have_skills \u00b7 missing ['biological data (genomics, genotype-to-phenotype prediction, strain or process optimization)', 'interest in biotechnology, energy, or climate'] \u00b7 extra ['biological data experience (genomics, genotype-to-phenotype prediction, strain or process optimization)', 'interest in biotechnology, energy or climate']",
+    "10 \u00b7 required_skills \u00b7 missing ['agent reliability and security risks', 'llm and agent evaluation (test datasets, metrics, regression testing, model-based evaluators)', 'major model apis or managed ai platform (e.g., amazon bedrock)', 'stakeholder communication'] \u00b7 extra ['agent reliability and security risk awareness', 'communication with technical and non-technical stakeholders', 'evaluation of llm applications or agents', 'major model apis or managed ai platform such as amazon bedrock']",
+    "10 \u00b7 nice_to_have_skills \u00b7 missing ['mcp servers'] \u00b7 extra ['mcp integration']",
+    "10 \u00b7 min_years_experience \u00b7 expected 2 \u00b7 got 7"
+  ]
+}
