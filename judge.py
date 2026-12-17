@@ -15,21 +15,7 @@ class Matches(BaseModel):
     pairs: list[Pair]
 
 
-JUDGE_PROMPT = """You are checking the output of a job-posting extractor.
-
-Required skills it seems to have MISSED:
-{missing}
-
-Skills it returned that weren't on the required list:
-{extra}
-
-Pair up items that mean the same requirement, even when worded differently.
-- Same: "aws" and "amazon web services experience"
-- Same: "ml" and "machine learning"
-- NOT the same: "java" and "javascript"
-- NOT the same: "react" and "react native"
-Only pair items you are sure about. Use each item at most once.
-If nothing matches, return an empty list."""
+JUDGE_PROMPT = """Pair them when one is a shorter, longer or reworded version of the other. Then add this example: Same: "debugging" and "debugging and troubleshooting"."""
 
 
 def judge_matches(missing, extra):
@@ -52,9 +38,11 @@ def judge_matches(missing, extra):
     # Don't trust the judge blindly: keep only pairs made of real leftovers,
     # and use each item once.
     kept, used = [], set()
+
     parsed = response.parsed_output
     if parsed is None:
         return []
+
     for pair in parsed.pairs:
         required, returned = pair.required.strip().lower(), pair.returned.strip().lower()
         if required in missing and returned in extra and required not in used and returned not in used:
