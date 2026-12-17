@@ -5,6 +5,8 @@ from datetime import datetime
 from pathlib import Path
 
 from extract_job import JobPost, extract
+from judge import judge_matches
+
 
 FIELDS = list(JobPost.model_fields)  # every top-level field in your schema
 
@@ -40,10 +42,18 @@ def normalise_skill(skill):
 def score_list(expected, got):
     want = {normalise_skill(s) for s in expected}  # what the posting really asks for
     have = {normalise_skill(s) for s in got}       # what the model returned
-    hits = want & have                             # in both
-    precision = len(hits) / len(have) if have else 1.0  # returned nothing = claimed nothing wrong
-    recall = len(hits) / len(want) if want else 1.0     # nothing to find = missed nothing
-    return precision, recall, want - have, have - want
+    missing = want - have                          # required, but not found by code
+    extra = have - want                            # returned, but not matched by code
+
+    # New in 0004: ask the judge about the leftovers code couldn't match.
+    pairs = judge_matches(missing, extra)
+    for pair in pairs:
+        missing.discard(pair.required)  # it was found after all, just worded differently
+        extra.discard(pair.returned)
+
+    precision = (len(have) - len(extra)) / len(have) if have else 1.0
+    recall = (len(want) - len(missing)) / len(want) if want else 1.0
+    return precision, recall, missing, extra, pairs
 
 
 def change_label(now, before):
