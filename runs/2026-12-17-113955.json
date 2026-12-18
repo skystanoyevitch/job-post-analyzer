@@ -1,0 +1,36 @@
+{
+  "passed": {
+    "title": 9,
+    "company": 10,
+    "work_mode": 10,
+    "location": 10,
+    "salary": 10,
+    "min_years_experience": 10,
+    "max_years_experience": 10
+  },
+  "lists": {
+    "required_skills": {
+      "precision": 0.8573809523809525,
+      "recall": 0.9275729646697389
+    },
+    "nice_to_have_skills": {
+      "precision": 0.9333333333333333,
+      "recall": 0.9843434343434343
+    }
+  },
+  "cases": 10,
+  "failures": [
+    "01 \u00b7 required_skills \u00b7 missing ['branching', 'collaboration with product owners and ux/ui designers', 'core react principles', 'problem-solving'] \u00b7 extra ['agile methodology', 'continuous delivery', 'software development life cycle (sdlc)']",
+    "02 \u00b7 required_skills \u00b7 missing [] \u00b7 extra ['clear communication', 'software project experience']",
+    "04 \u00b7 required_skills \u00b7 missing [] \u00b7 extra ['ai coding tools']",
+    "06 \u00b7 required_skills \u00b7 missing [] \u00b7 extra ['software development experience']",
+    "06 \u00b7 nice_to_have_skills \u00b7 missing ['asynchronous processing and background tasks'] \u00b7 extra []",
+    "07 \u00b7 title \u00b7 expected 'ML Infrastructure Lead (Ad Response Prediction)' \u00b7 got 'Machine Learning Infrastructure Engineer'",
+    "07 \u00b7 required_skills \u00b7 missing [] \u00b7 extra ['design patterns, reliability and scaling']",
+    "07 \u00b7 nice_to_have_skills \u00b7 missing [] \u00b7 extra ['code reviews, source control, build processes, testing, and operations']",
+    "08 \u00b7 required_skills \u00b7 missing ['gpu programming'] \u00b7 extra ['gpu performance optimization', \"master's or phd in computer science, electrical engineering, or related field (or equivalent experience)\", 'model training', 'modern ai inference systems', 'reinforcement learning']",
+    "08 \u00b7 nice_to_have_skills \u00b7 missing ['gpu performance optimization'] \u00b7 extra ['agent training and evaluation environments']",
+    "09 \u00b7 required_skills \u00b7 missing ['authorization to work in the united states', 'b.s. in computer science, data science, computational biology, mathematics, or related discipline (or equivalent education and experience)', 'clean, versioned datasets', 'expert sql', 'integrating ai into real systems and workflows', 'working independently in a small company'] \u00b7 extra ['basic sql', 'data engineering']",
+    "09 \u00b7 nice_to_have_skills \u00b7 missing [] \u00b7 extra ['genotype-to-phenotype prediction', 'strain or process optimization']"
+  ]
+}
