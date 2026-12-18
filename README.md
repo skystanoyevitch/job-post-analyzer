@@ -1,18 +1,55 @@
 <!-- Before -->
 
-# Before (1-Posting Baseline)
+# Job Post Analyzer
 
-field pass change
-title 1/1 new
-company 1/1 new
-work_mode 1/1 new
-location 1/1 new
-salary 1/1 new
-required_skills 0/1 new
-nice_to_have_skills 1/1 new
-min_years_experience 1/1 new
-max_years_experience 1/1 new
-overall 8/9 (89%)
+Turns a messy job posting into clean, structured data (title, work mode, salary,
+required skills and more) using an LLM with validated structured outputs, plus an
+eval suite that measures how often it's right.
+
+**Demo:** [60-second video](TODO-link) · **Stack:** Python, Claude API, Pydantic, FastAPI, pytest
+
+## Quick start
+
+```bash
+git clone https://github.com/YOUR-USERNAME/job-post-analyzer
+cd job-post-analyzer
+uv sync                                   # installs everything from the lockfile
+export ANTHROPIC_API_KEY="sk-ant-..."     # your key; never commit it
+uv run fastapi dev api.py                 # then open http://127.0.0.1:8000/docs
+```
+
+## Use the API
+
+```bash
+curl -X POST http://127.0.0.1:8000/extract \
+  -H "Content-Type: application/json" \
+  -d '{"posting": "Acme is hiring a remote Applied AI Engineer. Required: Python and SQL. 3+ years. $150k-$190k."}'
+```
+
+| Endpoint        | What it does                                         |
+| --------------- | ---------------------------------------------------- |
+| `GET /health`   | Returns `{"status": "ok"}` when the server is up     |
+| `POST /extract` | Takes `{"posting": "..."}`, returns a `JobPost`      |
+| `GET /docs`     | Interactive docs, generated from the Pydantic models |
+
+Errors: `422` if the posting is under 50 or over 20,000 characters;
+`502` if the model's answer doesn't fit the schema.
+
+## Project structure
+
+```
+job-post-analyzer/
+├── extract_job.py      # JobPost schema + extract(): the core
+├── api.py              # FastAPI front door: POST /extract
+├── test_api.py         # API tests, no model calls (uv run pytest)
+├── eval.py             # scores the extractor against my hand-checked answers
+├── judge.py            # LLM judge for differently worded skills
+├── judge_check.py      # how often the judge agrees with my labels
+├── postings/           # raw job postings
+├── golden/             # my hand-checked answers, one per posting
+├── judge_labels.json   # my labels for checking the judge
+└── runs/               # every eval run, saved
+```
 
 ## Results
 
@@ -125,3 +162,23 @@ can score the same answers with and without the judge.
 uv run eval.py          # scores every field, saves a run to runs/
 uv run judge_check.py   # judge agreement with my labels
 ```
+
+## What I learned
+
+- **An eval can only measure what the schema can represent.** "0–2 years" squashed into
+  a single number looked correct to an automated check, because my hand-written answer
+  had the same limit. I only caught it by reading real outputs.
+- **Pass/fail can hide real progress.** Strict scoring said required skills were right on
+  2 of 10 postings. Precision and recall showed the real picture: about 3 in 4 returned
+  skills were correct, and about 2 in 3 required ones were found.
+- **A judge needs checking too.** My LLM judge agreed with me on 4 of 7 "same" pairs and
+  3 of 8 "different" pairs. Most disagreements came down to one unwritten rule: does
+  covering _part_ of a requirement count?
+- **A before/after comparison needs the same inputs.** My first "before" was 1 posting
+  and my "after" was 10, so the numbers measured how many postings I'd added, not improvement.
+
+## What's next
+
+- Write the partial-coverage rule into the judge prompt, and re-check agreement
+- Split compound requirements into one skill per item in my labels
+- Save extractions once and re-score them, so judge on vs. off compares identical answers
